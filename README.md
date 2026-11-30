@@ -20,6 +20,15 @@ flowchart TD
 - The design combines a MAX3010x optical sensor, BH1750 light sensor, and an INMP441 I2S microphone.
 - The readings support review of the sensors and data collection.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| ESP32-C3 DevKitM-1 | Sensor acquisition and BLE | PlatformIO esp32-c3-devkitm-1 |
+| MAX3010x optical module | Optical sensor input | The source uses MAX30100lib and lists MAX30100/30102 |
+| BH1750 | Ambient light measurement | I2C sensor |
+| INMP441 | Sound-level sampling | I2S microphone |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -45,3 +54,12 @@ flowchart TD
 
 - [source/platformio.ini](source/platformio.ini)
 - [source/src/main.cpp](source/src/main.cpp)
+
+## Release notes
+
+- The original firmware and its PlatformIO dependencies are included. The photo shows the assembled sensor prototype. No medical diagnosis or predictive performance is established.
+
+## Project images
+
+![Original bench photograph of the assembled ESP32-C3 wearable sensor prototype.](assets/media/wearable-sensor-prototype.webp)
+*Original bench photograph of the assembled ESP32-C3 wearable sensor prototype.*

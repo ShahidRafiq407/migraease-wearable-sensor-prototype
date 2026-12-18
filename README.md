@@ -2,7 +2,7 @@
 
 An ESP32-C3 wearable prototype that collects optical pulse data, ambient light, and sound-level readings and reports the measurements over Bluetooth Low Energy.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete MigraEase Wearable Sensor Prototype guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/migraease-wearable-sensor-prototype/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete MigraEase Wearable Sensor Prototype guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/migraine-tracking-wearable/).
 
 ![MigraEase sensor assembly with its controller, battery, and wired sensor modules](assets/project.webp)
 

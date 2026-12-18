@@ -2,6 +2,8 @@
 
 An ESP32-C3 wearable prototype that collects optical pulse data, ambient light, and sound-level readings and reports the measurements over Bluetooth Low Energy.
 
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete MigraEase Wearable Sensor Prototype guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/migraease-wearable-sensor-prototype/).
+
 ![MigraEase sensor assembly with its controller, battery, and wired sensor modules](assets/project.webp)
 
 **Stage** · Bench prototype
@@ -63,3 +65,7 @@ flowchart TD
 
 ![Original bench photograph of the assembled ESP32-C3 wearable sensor prototype.](assets/media/wearable-sensor-prototype.webp)
 *Original bench photograph of the assembled ESP32-C3 wearable sensor prototype.*
+
+## Built by SMB Robotics
+
+This project was built and tested by [SMB Robotics](https://smbrobotic.com/), an engineering team in Pakistan. Browse more open builds in our [ESP32 project ideas we have actually built](https://smbrobotic.com/esp32-project-ideas/). Need a custom version? See our [custom robotics services](https://smbrobotic.com/custom-robotics-services/) and [custom PCB design services](https://smbrobotic.com/custom-pcb-design-services/).
